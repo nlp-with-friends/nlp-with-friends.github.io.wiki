@@ -37,7 +37,7 @@ Speaker TBD:
 - If we're still using eventbrite, add the eventbrite link to `eventbrite: "<url>"` (inside quotes)
 - Change date and time to correct ones
 - Add the speaker's website in the last line to `url: "<website>"`
-3. Update their talk page. Placeholder files for each date have already been created. 
+3. Update their talk page in `_upcoming/`. Files are named according to talk dates and speaker. Placeholder files for each Spring 2021 date have already been created. 
 - In the header update the permalink `first-last` to be the actual name; Speaker TBD in both places to be actual First Last (must match `_data/authors.yml` name); and verify the time is correct.
 - In the body, replace `...` in the one-liner field with the lolmythesis TLDR
 - Replace `Abstract coming soon!` with the abstract body.
