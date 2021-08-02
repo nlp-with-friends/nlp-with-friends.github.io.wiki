@@ -13,36 +13,34 @@ These are all the files that will need to be touched (eventually), paths relativ
 
 ## First: when you're adding info before the talk (3 steps)
 1. put the speaker photo into `assets/images/speakers/`
-2. update `_data/authors.yml`. Each speaker has an entry in this file. Copy the placeholder from below to create a new entry for your speaker. 
+2. update `_data/authors.yml`. Each speaker has an entry in this file. There may be a placeholder for the talk date in this file already -- if not copy from below to create a new entry for your speaker. 
 ```
-Speaker TBD:
-  name   : "Speaker TBD"
-  avatar : "/assets/images/placeholders/placeholder4.png"
-  bio    : "Title TBD"
-  eventbrite : ""
+Speaker TBA:
+  home   : "/speakers/speaker-tba"
+  name   : "Speaker TBA"
+  avatar : "/assets/images/placeholders/placeholder3.png"
+  bio    : "Title TBA"
   links:
-    - label: "Mar 03, 2021"
+    - label: "Sept 22, 2021"
       icon: "far fa-fw fa-calendar-alt"
       url: "/calendar"
-    - label: "14:00 UTC"
+    - label: "Time TBA"
       icon: "far fa-fw fa-clock"
-      url: "https://www.timeanddate.com/worldclock/converter.html?iso=20210303T140000&p1=1440&p2=224&p3=179&p4=136&p5=676&p6=33&p7=152"
+      url: ""
     - label: "Website"
       icon: "fas fa-fw fa-link"
       url: ""
 ```
-- Change `Speaker TBD` in both locations to Firstname Lastname of the speaker.  
-- Change the avatar path to the speaker's photo, e.g. `/assets/images/placeholders/first-last.png`.  
-- Change bio field to the talk title.  
-- If we're still using eventbrite, add the eventbrite link to `eventbrite: "<url>"` (inside quotes)
-- Change date and time to correct ones
+- Change `Speaker TBA` in both locations to Firstname Lastname of the speaker.  
+- Change the avatar path from a placeholder smiley to the speaker's photo you just added, e.g. `/assets/images/placeholders/first-last.png`.  
+- Change bio field to the talk title 
+- Change date and time to correct ones, and in the url field for time, add a [timeconverter site link](https://www.timeanddate.com/worldclock/converter.html?iso=20210805T140000&p1=1440&p2=224&p3=179&p4=304&p5=195&p6=676&p7=176&p8=33&p9=248&p10=152) for the correct date+time
 - Add the speaker's website in the last line to `url: "<website>"`
-3. Update their talk page. Placeholder files for each date have already been created, under the `_upcoming` folder. 
-- In the header update the permalink `first-last` to be the actual name; Speaker TBD in both places to be actual First Last (must match `_data/authors.yml` name); and verify the time is correct.
+3. Create/update their talk page. If a page hasn't already been created in `_upcoming/` for this speaker, copy the placeholder file `_upcoming/speaker-tba.md` to `_upcoming/first-last.md` 
+- In the header update the permalink `first-last` to be the actual name; Speaker TBA in both places to be actual First Last (must match `_data/authors.yml` name); and verify the time is correct and there's a timeconverter link.
 - In the body, replace `...` in the one-liner field with the lolmythesis TLDR
 - Replace `Abstract coming soon!` with the abstract body.
-- Add the bio at the end: `**Speaker** is to be announced soon.` --> `**Alan** is a 3rd year PhD student...`
-- [Optional but nice], rename the file from e.g. `_upcoming/2021-03-03-first-last.md` to have their actual name
+- Add the bio at the end: `**Speaker** is ...` --> `**Alan** is a 3rd year PhD student...`
 
 
 ## Second: when the talk is the next one (2 steps)
